@@ -3,15 +3,11 @@
 &emsp; 💻 CS Student @ Carleton University
 <br>&emsp; 💼 Prev @ Fidus Systems
 
-<br>
-
 # 📱 Where you can find me:
 
 &emsp; 🌐 **Website:** https://shaanchander.ca  
 &emsp; 🔵 **LinkedIn:** https://linkedin.com/in/shaanchander  
 <br>&emsp; 📬 I don’t list my email publicly to avoid spam — the best way to reach me is on LinkedIn
-
-<br>
 
 # 🧰 Tech Stack
 
