@@ -18,7 +18,6 @@
 <code><img height="30" src="https://img.shields.io/badge/java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"></code>
 <code><img height="30" src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E"></code>
 <code><img height="30" src="https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=php&logoColor=white"></code>
-<code><img height="30" src="https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white"></code>
 
 ### Frameworks / Libraries
 <code><img height="30" src="https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white"></code>
