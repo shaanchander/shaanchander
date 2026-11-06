@@ -7,7 +7,7 @@
 
 &emsp; 🌐 **Website:** https://shaanchander.ca  
 &emsp; 🔵 **LinkedIn:** https://linkedin.com/in/shaanchander  
-<br>&emsp; 📬 I don’t list my email publicly to avoid spam — the best way to reach me is on LinkedIn
+<br>&emsp; (The best way to reach me is on LinkedIn)
 
 # 🧰 Tech Stack
 
