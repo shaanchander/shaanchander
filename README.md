@@ -1,7 +1,7 @@
 # 👋🏽 Hi, I'm Shaan
 
 &emsp; 💻 CS Student @ Carleton University
-<br>&emsp; 💼 SWE @ Ericsson, Prev @ Solace, Fidus Systems
+<br>&emsp; 💼 Currently @ Ericsson, Prev @ Solace, Fidus Systems
 
 # 📱 Where you can find me:
 
